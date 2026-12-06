@@ -1,0 +1,5 @@
+*.tgz
+bin/ops.log
+bin/ops.log.1
+bin/err.log
+node_modules/

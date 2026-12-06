@@ -1,0 +1,38 @@
+{
+  "name": "dsh-yanhand",
+  "version": "0.1.0",
+  "description": "yanhand：给 AI 一套看得见的虚拟键鼠 + 桌面视界面板。操作可见、状态可见、读到的内容也是数据。仅 Windows。",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "bin/yanhand.exe",
+    "bin/hand.py",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "yanhand",
+    "virtual-pointer",
+    "uia",
+    "computer-use",
+    "windows"
+  ],
+  "os": [
+    "win32"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

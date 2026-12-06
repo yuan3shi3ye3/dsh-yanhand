@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-yanhand
+      name: 'dsh-yanhand'
+      config:
+        enabled: true
+        autoStart: true
